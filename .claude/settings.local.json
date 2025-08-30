@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)",
+      "Bash(npx tailwindcss init:*)",
+      "Bash(npm uninstall:*)",
+      "WebFetch(domain:localhost)",
+      "WebSearch",
+      "WebFetch(domain:maps.googleapis.com)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
